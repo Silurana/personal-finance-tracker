@@ -1,0 +1,28 @@
+@import "tailwindcss";
+@config "../tailwind.config.js";
+
+@layer base {
+  body {
+    @apply bg-background text-slate-900 font-sans;
+  }
+}
+
+@utility card {
+  @apply bg-surface rounded-xl border border-slate-200 shadow-sm p-6;
+}
+
+@utility btn {
+  @apply inline-flex items-center justify-center rounded-lg px-4 py-2 font-medium transition-all duration-200 active:scale-95 disabled:opacity-50 disabled:pointer-events-none;
+}
+
+@utility btn-primary {
+  @apply btn bg-primary-600 text-white hover:bg-primary-700 shadow-sm;
+}
+
+@utility btn-outline {
+  @apply btn border border-slate-200 bg-white text-slate-700 hover:bg-slate-50;
+}
+
+@utility input {
+  @apply w-full rounded-lg border border-slate-200 bg-white px-4 py-2 outline-none transition-all focus:border-primary-500 focus:ring-2 focus:ring-primary-500/20;
+}
